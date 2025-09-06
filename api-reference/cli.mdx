@@ -1,0 +1,59 @@
+---
+title: Greptile CLI
+description: Install and use the official command-line interface to query repositories from your terminal.
+icon: terminal
+---
+
+Use the Greptile CLI to explore codebases, ask questions, and quickly test queries from your terminal.
+
+> The CLI is distributed via `npm` and authenticated with GitHub.
+
+## Quickstart
+
+```bash
+# 1) Install
+npm install -g greptile
+greptile addPath   # ensures the binary is on your PATH
+
+# 2) Authenticate with GitHub
+greptile auth
+
+# 3) Add repositories (URL or owner/repo; up to 10)
+greptile add <repo-url|owner/repo>
+
+# (Optional) List / remove repos in your session
+greptile list
+greptile remove <repo-url|owner/repo>
+
+# 4) Start an interactive session
+greptile start
+```
+
+## Commands
+
+```bash
+# Show help for all commands
+greptile help
+
+# Authenticate with GitHub
+greptile auth
+
+# Add / list / remove repositories in the active session
+greptile add <repo-url|owner/repo>
+greptile list
+greptile remove <repo-url|owner/repo>
+
+# Start interactive chat against the repos you've added
+greptile start
+```
+
+## Troubleshooting
+
+- **`greptile: command not found`** → Run `greptile addPath` after install to place the binary on your PATH.
+- **Auth issues** → Re-run `greptile auth` and verify your GitHub token/flow completes.
+
+## Uninstall
+
+```bash
+npm uninstall -g greptile
+```

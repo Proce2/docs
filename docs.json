@@ -55,7 +55,8 @@
               "api-reference/index",
               "api-reference/get-repository",
               "api-reference/query",
-              "api-reference/zapier"
+              "api-reference/zapier",
+              "api-reference/cli"
             ]
           }
         ]
